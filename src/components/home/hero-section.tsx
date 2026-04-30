@@ -58,14 +58,14 @@ export function HeroSection() {
             priority
             className="h-[420px] w-full rounded-[16px] object-cover"
           />
-          <div className="absolute -left-5 bottom-6 flex items-center gap-3 rounded-[10px] border border-neutral-200 bg-white px-[18px] py-[14px] shadow-[0_4px_24px_rgba(0,0,0,0.08)]">
+          <div className="absolute -left-5 bottom-6 flex items-center gap-3 rounded-[10px] border border-neutral-200/10 bg-white/5 backdrop-blur-2xl px-[18px] py-[14px] shadow-[0_4px_24px_rgba(0,0,0,0.08)]">
             <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[8px] bg-red-light">
               <svg viewBox="0 0 24 24" className="h-[18px] w-[18px] fill-none stroke-red" strokeWidth="1.8">
                 <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
             </div>
-            <div>
-              <p className="text-[14px] font-semibold text-ink">HIPAA Compliant</p>
+            <div className="">
+              <p className="text-[14px] font-semibold  text-ink">HIPAA Compliant</p>
               <p className="text-[13px] font-light text-neutral-600">Your data is always protected</p>
             </div>
           </div>

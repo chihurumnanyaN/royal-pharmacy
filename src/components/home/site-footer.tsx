@@ -33,7 +33,7 @@ export function SiteFooter() {
                 { href: "/services", label: "Medication Sync" },
               ].map(({ href, label }) => (
                 <li key={label}>
-                  <Link href={href} className="text-[13px] font-light text-white/55 transition-colors hover:text-white">
+                  <Link href={href} className="text-[13px] font-light !text-white/55 transition-colors hover:text-white">
                     {label}
                   </Link>
                 </li>
@@ -52,7 +52,7 @@ export function SiteFooter() {
                 { href: "/products",    label: "Products" },
               ].map(({ href, label }) => (
                 <li key={label}>
-                  <Link href={href} className="text-[13px] font-light text-white/55 transition-colors hover:text-white">
+                  <Link href={href} className="text-[13px] font-light !text-white/55 transition-colors hover:text-white">
                     {label}
                   </Link>
                 </li>
