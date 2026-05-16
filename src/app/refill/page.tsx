@@ -1,6 +1,7 @@
 import { SiteHeader } from "@/components/home/site-header";
 import { SiteFooter } from "@/components/home/site-footer";
 import { PageHero } from "@/components/ui/page-hero";
+import { FaEnvelope, FaFax, FaLock, FaPhoneAlt } from "react-icons/fa";
 
 const inputCls =
   "w-full rounded-[6px] border border-neutral-200 bg-white px-[14px] py-[11px] text-[15px] text-ink outline-none transition-colors focus:border-red placeholder:text-neutral-400 placeholder:font-light";
@@ -17,13 +18,13 @@ export default function RefillPage() {
     <>
       <SiteHeader />
       <PageHero
-        breadcrumb="Refill Prescription"
+        crumbs={[{ label: "Home", href: "/" }, { label: "Refill Prescription" }]}
         label="Quick & Secure"
         title="Refill your prescription"
         subtitle="Takes under 2 minutes. HIPAA-secure. Ready for pickup or delivery."
       />
 
-      <section className="bg-neutral-50 px-8 py-20">
+      <section className="bg-neutral-50 px-3 py-20">
         <div className="mx-auto max-w-[1160px]">
           <div className="mx-auto max-w-[640px]">
 
@@ -32,11 +33,10 @@ export default function RefillPage() {
               {steps.map((s, i) => (
                 <div key={s.n} className="flex flex-1 items-center">
                   <div className="flex items-center gap-2.5">
-                    <div className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-[12px] font-semibold ${
-                      s.active
-                        ? "border-2 border-red bg-red-light text-red"
-                        : "bg-neutral-200 text-neutral-600"
-                    }`}>
+                    <div className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-[12px] font-semibold ${s.active
+                      ? "border-2 border-red bg-red-light text-red"
+                      : "bg-neutral-200 text-neutral-600"
+                      }`}>
                       {s.n}
                     </div>
                     <span className={`text-[13px] font-medium ${s.active ? "text-ink" : "text-neutral-600"}`}>
@@ -51,7 +51,7 @@ export default function RefillPage() {
             </div>
 
             {/* Form card */}
-            <div className="rounded-[14px] border border-neutral-200 bg-white p-9">
+            <div className="rounded-[14px] border border-neutral-200 bg-white p-4 py-6 md:p-9">
               <h3 className="mb-1.5 text-[19px] font-semibold text-ink">Prescription information</h3>
               <p className="mb-7 text-[14px] font-light text-neutral-600">
                 Enter your Rx number from the label on your medication bottle, or fill in the details below.
@@ -81,7 +81,7 @@ export default function RefillPage() {
                 </div>
                 <div>
                   <label className={labelCls}>Phone number</label>
-                  <input className={inputCls} type="tel" placeholder="(713) 555-0100" />
+                  <input className={inputCls} type="tel" placeholder="(203) 725-3972" />
                 </div>
               </div>
               <div className="mb-5">
@@ -104,13 +104,13 @@ export default function RefillPage() {
               </div>
 
               <div className="flex justify-end">
-                <button className="rounded-[6px] bg-red px-8 py-3 text-[15px] font-medium text-white transition-colors hover:bg-red-dark">
+                <button className="rounded-[6px] bg-red px-3 py-3 text-[15px] font-medium text-white transition-colors hover:bg-red-dark">
                   Continue →
                 </button>
               </div>
 
-              <p className="mt-4 text-center text-[12px] font-light leading-[1.6] text-neutral-400">
-                🔒 Your information is encrypted and HIPAA-protected. We will never share your health data.
+              <p className="mt-4 flex items-center justify-center gap-1.5 text-center text-[12px] font-light leading-[1.6] text-neutral-400">
+                <FaLock className="md:text-[10px] text-lg text-green-500 w-5" /> Your information is encrypted and HIPAA-protected. We will never share your health data.
               </p>
             </div>
 
@@ -119,12 +119,14 @@ export default function RefillPage() {
               <p className="mb-3 text-[13px] font-semibold text-ink">Prefer another method?</p>
               <div className="grid grid-cols-3 gap-3">
                 {[
-                  { emoji: "📞", title: "Call Us",    sub: "(800) 555-0199" },
-                  { emoji: "🏪", title: "In-Store",   sub: "Bring your bottle" },
-                  { emoji: "📠", title: "Doctor Fax", sub: "(800) 555-0200" },
+                  { icon: FaPhoneAlt, title: "Call Us", sub: "(203) 725-3972" },
+                  { icon: FaEnvelope, title: "Email", sub: "info@royalelitehomecare.com" },
+                  { icon: FaFax, title: "Doctor Fax", sub: "(203) 527-6784" },
                 ].map((m) => (
-                  <div key={m.title} className="rounded-[8px] border border-neutral-200 p-4 text-center">
-                    <div className="mb-1.5 text-xl">{m.emoji}</div>
+                  <div key={m.title} className="flex flex-col items-center rounded-[8px] border border-neutral-200 p-4 text-center">
+                    <div className="mb-2 flex h-8 w-8 items-center justify-center rounded-full bg-neutral-50 text-neutral-600">
+                      <m.icon className="md:text-lg  text-red-700" />
+                    </div>
                     <p className="mb-0.5 text-[12px] font-semibold text-ink">{m.title}</p>
                     <p className="text-[11px] font-light text-neutral-600">{m.sub}</p>
                   </div>

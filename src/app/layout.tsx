@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { DM_Sans, DM_Serif_Display } from "next/font/google";
+import { DM_Sans, Poppins } from "next/font/google";
+import { CartProvider } from "@/context/cart-context";
 import "./globals.css";
 
 const dmSans = DM_Sans({
@@ -8,11 +9,11 @@ const dmSans = DM_Sans({
   display: "swap",
 });
 
-const dmSerif = DM_Serif_Display({
+const poppins = Poppins({
   subsets: ["latin"],
-  weight: ["400"],
+  weight: ["400", "500", "600", "700"],
   style: ["normal", "italic"],
-  variable: "--font-dm-serif",
+  variable: "--font-poppins",
   display: "swap",
 });
 
@@ -26,8 +27,10 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${dmSans.variable} ${dmSerif.variable}`}>
-      <body className="antialiased" suppressHydrationWarning>{children}</body>
+    <html lang="en" className={`${dmSans.variable} ${poppins.variable}`}>
+      <body className="antialiased" suppressHydrationWarning>
+        <CartProvider>{children}</CartProvider>
+      </body>
     </html>
   );
 }

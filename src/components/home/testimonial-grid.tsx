@@ -3,7 +3,7 @@ const testimonials = [
     quote: '"The pharmacist spent 15 minutes explaining my new medication to me. That kind of personal attention is impossible to find at a big chain. I won\'t go anywhere else."',
     initials: "MR",
     name: "Margaret R.",
-    city: "Houston, TX",
+    city: "Waterbury, CT",
   },
   {
     quote: '"Same-day delivery is a game changer for my elderly mother. The app is simple, the team is friendly, and her medication arrives right on time every single time."',
@@ -21,7 +21,7 @@ const testimonials = [
 
 export function TestimonialGrid() {
   return (
-    <section id="reviews" className="bg-white px-8 py-20">
+    <section id="reviews" className="bg-white px-3 py-20">
       <div className="mx-auto max-w-[1160px]">
         {/* Header */}
         <div className="mb-12 text-center">

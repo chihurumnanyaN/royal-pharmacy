@@ -9,7 +9,7 @@ const stats = [
 
 export function AboutSection() {
   return (
-    <section id="about" className="bg-neutral-50 px-8 py-20">
+    <section id="about" className="bg-neutral-50 px-3 py-20">
       <div className="mx-auto max-w-[1160px]">
         <div className="grid grid-cols-1 items-center gap-20 lg:grid-cols-2">
 
@@ -54,7 +54,7 @@ export function AboutSection() {
             {/* Stats */}
             <div className="grid grid-cols-3 overflow-hidden rounded-[10px] border border-neutral-200">
               {stats.map((s, i) => (
-                <div key={s.value} className={`bg-white px-8 py-7 ${i < stats.length - 1 ? "border-r border-neutral-200" : ""}`}>
+                <div key={s.value} className={`bg-white px-3 md:px-3 py-7 ${i < stats.length - 1 ? "border-r border-neutral-200" : ""}`}>
                   <p className="font-serif text-[42px] leading-none text-red">{s.value}</p>
                   <p className="mt-1.5 text-[14px] font-light text-neutral-600">{s.label}</p>
                 </div>

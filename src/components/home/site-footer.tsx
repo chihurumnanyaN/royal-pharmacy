@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export function SiteFooter() {
   return (
-    <footer className="bg-ink px-8 pt-16">
+    <footer className="bg-ink px-3 pt-16">
       <div className="mx-auto max-w-[1160px]">
         {/* Top grid */}
         <div className="grid grid-cols-1 gap-12 border-b border-white/[0.08] pb-12 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
@@ -69,9 +69,9 @@ export function SiteFooter() {
               ))}
             </ul>
             <p className="mt-4 text-[13px] font-light leading-[1.6] text-white/55">
-              1234 Health Ave<br />
-              Houston, TX 77001<br />
-              (800) 555-0199
+              1420B Meriden Rd.<br />
+              Waterbury, CT 06705<br />
+              (203) 725-3972
             </p>
           </div>
         </div>

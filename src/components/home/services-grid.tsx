@@ -33,7 +33,7 @@ const services = [
 
 export function ServicesGrid() {
   return (
-    <section id="services" className="bg-white px-8 py-20">
+    <section id="services" className="bg-white px-3 py-20">
       <div className="mx-auto max-w-[1160px]">
         {/* Header */}
         <div className="mb-12 flex flex-wrap items-end justify-between gap-5">
